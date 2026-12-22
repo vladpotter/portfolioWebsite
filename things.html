@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>vladpotter's Website!</title>
+</head>
+<body>
+    <header> <h1>Here are some things that I've made!</h1> </header>
+    <h2><p>I have made a couple of games, I have made a game called Eugene Quest for Haven, it's about a orange guy named Eugene who climbs a mountain. I made Eugene Quest with my friend.</p></h2>
+    <a href="https://vladpotter.itch.io/eugene-quest" class="button">You can play it here!</a>
+    <h3><p>I have also made a Bookmarklet, what is a bookmarklet you ask, a bookmarklet is a bookmark that goes into your bookmarks bar and it modifies the website that you are on. Try it here</p></h3>
+    <p>Drag this into your bookmark bar:</p>
+
+    <a href="javascript:(function(){
+        var fun;
+        var randNum = Math.random();
+
+        alert('Press 1 for a surprise, 2 for a random number generator, 3 for greetings, and 4 for feedback.');
+
+        function handleKey(event) {
+
+            if(event.key === '1') {
+                fun = Math.random();
+
+                if(fun >= 0.5 && fun <= 0.79) {
+                    alert('You Win! Reload the page to play again!');
+                    document.body.style.backgroundColor = 'green';
+                }
+                else if(fun <= 0.49) {
+                    alert('You Lose, reload the page to play again!');
+                    document.body.style.backgroundColor = 'red';
+                }
+                else {
+                    alert('Jackpot! You can now edit text on this website!');
+                    document.body.contentEditable = 'true';
+                }
+            }
+
+            else if(event.key === '2') {
+                alert(randNum);
+                randNum = Math.random();
+            }
+
+            else if(event.key === '3') {
+                alert('Hi');
+                alert('Hello');
+                alert('Greetings');
+                alert('你好');
+                alert('Howdy Partner!');
+                alert('Good morning?');
+                alert('Good afternoon?');
+                alert('Good Evening?');
+                alert('Good night?');
+                alert('How are you?');
+                alert('Oh Im sorry to hear that');
+                alert('再见');
+                alert('Goodbye');
+                alert('This is the last one I swear');
+                alert('I lied');
+                alert('Ok, goodbye');
+            }
+
+            else if(event.key === '4') {
+                const textbox = prompt('Do you like my bookmarklet?');
+
+                if(textbox && textbox.toLowerCase() === 'yes') {
+                    alert('Yay, thank you');
+                }
+                else if(textbox && textbox.toLowerCase() === 'no') {
+                    alert(':(');
+                }
+                else {
+                    alert('ok');
+                }
+            }
+        }
+
+        document.addEventListener('keydown', handleKey);
+
+    })();" class="button">
+        this
+    </a>
+    <h4><p>I have made some other things like a game for Jame Gam and more that you can see on my itch.io and GitHub pages linked below</p></h4>
+    <a href="https://vladpotter.itch.io/" class="button"> itch.io</a>
+    <a href="https://github.com/vladpotter" class="button">GitHub</a>
+    <a href="index.html" class="button">go back</a>
+</body>
+</html>

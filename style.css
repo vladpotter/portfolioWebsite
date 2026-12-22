@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Tiny5+Duo:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+body { 
+text-align: center;
+background-color: #2089f9;
+transition: all 0.3s ease;
+align-items: center;
+font-family: Tiny5 Duo;
+}
+
+header {
+    font-size: 50px;
+}
+
+.button {
+    background-color: black;
+    color:white;
+    border-radius: 50px;
+    display:block;
+    margin-bottom: 10px;
+    transition: transform 0.3s ease;
+    text-decoration: none;
+    outline: 2px;
+    padding: 15px;
+    font-size: 50px;
+    flex-wrap: wrap;
+    flex-direction: row;
+    border-spacing: 10px;
+    
+
+}
+h1 {
+    font-size: 100px;
+}
+
+h2 {
+    font-size: 30px;
+}
+
+h3 {
+    font-size: 30px;
+}
+
+h4 {
+    font-size: 30px;
+}
+.button:hover {
+    transform: scale(1.1);
+    
+}
