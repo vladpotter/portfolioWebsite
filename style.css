@@ -11,8 +11,10 @@ font-family: Tiny5 Duo;
 }
 
 header {
-    font-size: 50px;
+    font-size: 100px;
     transition: all 0.4s ease-in-out;
+    padding-bottom: 30px;
+    padding-top: 20px;
 }
 
 header:hover {
@@ -37,7 +39,7 @@ header:hover {
 
 }
 h1 {
-    font-size: 100px;
+    font-size: 30px;
 }
 
 h2 {
