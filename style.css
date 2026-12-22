@@ -12,6 +12,11 @@ font-family: Tiny5 Duo;
 
 header {
     font-size: 50px;
+    transition: all 0.4s ease-in-out;
+}
+
+header:hover {
+    transform: scale(1.2);
 }
 
 .button {
