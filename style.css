@@ -15,7 +15,31 @@ header {
     transition: all 0.4s ease-in-out;
     padding-bottom: 30px;
     padding-top: 20px;
+    text-decoration: none;
+    
 }
+
+.muffin {
+    scale:0.1;
+    transition: all 0.1s ease-in-out
+}
+
+.muffin:hover {
+    rotate:360deg;
+    scale:1;
+}
+
+.secret:visited {
+    color:black;
+}
+
+
+
+* {
+    text-decoration: none;
+}
+
+
 
 header:hover {
     transform: scale(1.2);
@@ -57,3 +81,4 @@ h4 {
     transform: scale(1.1);
     
 }
+
