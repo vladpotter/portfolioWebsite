@@ -8,6 +8,7 @@ background-color: #2089f9;
 transition: all 0.3s ease;
 align-items: center;
 font-family: Tiny5 Duo;
+
 }
 
 header {
@@ -35,7 +36,7 @@ header {
     scale: 0.4;
     position: relative;
     top: -1500px;
-    left: -650px;
+    left: -550px;
     transition: all 0.3s ease-in-out;
 }
 
@@ -116,17 +117,7 @@ header {
 .parasite:hover {
     rotate:360deg;
 }
-.hack {
-    scale: 0.3;
-    position: relative;
-    top: -1300px;
-    left: 200px;
-    transition: all 0.3s ease-in-out;
-}
 
-.hack:hover {
-    rotate:360deg;
-}
 
 .muffin {
     scale:0.1;
@@ -147,6 +138,12 @@ header {
 * {
     text-decoration: none;
 }
+
+.mainFooter {
+    position:relative;
+    top:-2000px;
+}
+
 
 
 
