@@ -20,17 +20,6 @@ header {
     
 }
 
-.eugene {
-    scale: 0.2;
-    position: relative;
-    top: -1000px;
-    left: -650px;
-    transition: all 0.3s ease-in-out;
-}
-
-.eugene:hover {
-    rotate:360deg;
-}
 
 .shaw {
     scale: 0.4;
@@ -103,7 +92,7 @@ header {
 }
 
 .git:hover {
-    rotate:360deg;
+    rotate: 360deg;
 }
 
 .parasite {
