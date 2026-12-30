@@ -107,6 +107,9 @@ header {
     rotate:360deg;
 }
 
+.eugene {
+    scale: 0.1;
+}
 
 .muffin {
     scale:0.1;
